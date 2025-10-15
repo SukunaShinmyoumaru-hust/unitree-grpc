@@ -18,11 +18,12 @@ class BuildPy(build_py):
 
 setup(
     name='unitree_grpc',
-    version='0.2.0',
+    version='0.3.0',
     packages=find_packages(),
     install_requires=[
         'grpcio',
         'grpcio-tools',
+        'pyQt5'
     ],
     cmdclass={
         'build_py': BuildPy,
